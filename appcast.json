@@ -1,5 +1,5 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/DaviAugustoMS/cleandlec-releases/releases/download/v1.2.1/CleanDLEC-1.2.1.dmg",
-  "notes": "Faxina Dev avisa quando node_modules de projetos diferentes têm quase os mesmos pacotes e sugere compartilhar (ex.: pnpm); é só uma dica, nada muda sozinho. O auto-update agora é testado contra o appcast real e o release não sai mais com a telemetria desligada."
+  "version": "1.3.0",
+  "url": "https://github.com/DaviAugustoMS/cleandlec-releases/releases/download/v1.3.0/CleanDLEC-1.3.0.dmg",
+  "notes": "Notificações push opcionais (desligadas por padrão, em Ajustes e no onboarding). Faxina Dev mostra primeiro o que está parado há 90+ dias e ganha um relatório de espaço só leitura. A limpeza agendada mostra o que remove e permite pular a próxima execução."
 }
