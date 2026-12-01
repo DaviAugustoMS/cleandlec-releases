@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/DaviAugustoMS/cleandlec-releases/releases/download/v1.2.0/CleanDLEC-1.2.0.dmg",
-  "notes": "Motor de IA por CLI (Claude Code), desligado por padrão: só você liga em Ajustes → Inteligência, com aviso de que nome, caminho e tamanho dos itens vão ao provedor da sua conta. Sem ferramentas e sem gravar nada. Inclui as melhorias de Faxina Dev da 1.1.4."
+  "version": "1.2.1",
+  "url": "https://github.com/DaviAugustoMS/cleandlec-releases/releases/download/v1.2.1/CleanDLEC-1.2.1.dmg",
+  "notes": "Faxina Dev avisa quando node_modules de projetos diferentes têm quase os mesmos pacotes e sugere compartilhar (ex.: pnpm); é só uma dica, nada muda sozinho. O auto-update agora é testado contra o appcast real e o release não sai mais com a telemetria desligada."
 }
