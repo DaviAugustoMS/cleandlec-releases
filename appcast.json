@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/DaviAugustoMS/cleandlec-releases/releases/download/v1.3.0/CleanDLEC-1.3.0.dmg",
-  "notes": "Notificações push opcionais (desligadas por padrão, em Ajustes e no onboarding). Faxina Dev mostra primeiro o que está parado há 90+ dias e ganha um relatório de espaço só leitura. A limpeza agendada mostra o que remove e permite pular a próxima execução."
+  "version": "1.4.0",
+  "url": "https://github.com/DaviAugustoMS/cleandlec-releases/releases/download/v1.4.0/CleanDLEC-1.4.0.dmg",
+  "notes": "Faxina Dev lista projetos git e worktrees e permite excluir um a um com aviso de alteração não enviada. Clicar na linha marca o item e, em Arquivos Grandes, as pastas abrem os arquivos abaixo."
 }
