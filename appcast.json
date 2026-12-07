@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/DaviAugustoMS/cleandlec-releases/releases/download/v1.4.0/CleanDLEC-1.4.0.dmg",
-  "notes": "Faxina Dev lista projetos git e worktrees e permite excluir um a um com aviso de alteração não enviada. Clicar na linha marca o item e, em Arquivos Grandes, as pastas abrem os arquivos abaixo."
+  "version": "1.5.0",
+  "url": "https://github.com/DaviAugustoMS/cleandlec-releases/releases/download/v1.5.0/CleanDLEC-1.5.0.dmg",
+  "notes": "Movimento mais natural: botões, segmentos, interruptores e avisos com animação de mola. Shift+clique marca uma faixa de itens. Ao abrir, o app pergunta se você quer receber notificações."
 }
