@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/DaviAugustoMS/cleandlec-releases/releases/download/v1.5.0/CleanDLEC-1.5.0.dmg",
-  "notes": "Movimento mais natural: botões, segmentos, interruptores e avisos com animação de mola. Shift+clique marca uma faixa de itens. Ao abrir, o app pergunta se você quer receber notificações."
+  "version": "1.5.1",
+  "url": "https://github.com/DaviAugustoMS/cleandlec-releases/releases/download/v1.5.1/CleanDLEC-1.5.1.dmg",
+  "notes": "Faxina Dev: seleção em lote de projetos e worktrees, com painéis separados e aviso antes de mover para a Lixeira. Base do controle de recursos pagos (ainda desativado)."
 }
