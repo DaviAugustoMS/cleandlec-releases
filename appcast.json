@@ -1,5 +1,5 @@
 {
-  "version": "1.5.1",
-  "url": "https://github.com/DaviAugustoMS/cleandlec-releases/releases/download/v1.5.1/CleanDLEC-1.5.1.dmg",
-  "notes": "Faxina Dev: seleção em lote de projetos e worktrees, com painéis separados e aviso antes de mover para a Lixeira. Base do controle de recursos pagos (ainda desativado)."
+  "version": "1.6.0",
+  "url": "https://github.com/DaviAugustoMS/cleandlec-releases/releases/download/v1.6.0/CleanDLEC-1.6.0.dmg",
+  "notes": "Limpeza de Docker na Faxina Dev: cache de build, imagens e volumes sem uso, com confirmação e nada pré-marcado. Aviso quando houver imagem ou volume de Docker parado há 3 dias ou mais. Reconhece o OrbStack. A remoção de Docker segue o controle de recursos pagos (ainda desativado)."
 }
